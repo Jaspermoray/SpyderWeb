@@ -1,110 +1,99 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>Jasper Coles Hood</title>
-        <link rel="stylesheet" href="style.css?v=225">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Projects | Jasper Coles Hood</title>
+        <meta name="description" content="Software projects by Jasper Coles Hood.">
+        <link rel="icon" href="pictures/icons/favicon-32.png" sizes="32x32">
+        <link rel="apple-touch-icon" href="pictures/icons/apple-touch-icon.png">
+        <link rel="stylesheet" href="style.css?v=300">
     </head>
     <body>
-        <div class="container">
-            <ul id="topbar">
-                <li class="bar-name">
-                    <a href="index.html" target="_self">
-                        Jasper Coles Hood
-                    </a>
-                    </li>
-                <li class="bar">
-                    <a href="projects.html" target="_self">
-                        Projects
-                    </a>
-                    </li>
-                <li class="bar">
-                    <a href="research.html" target="_self">
-                        Research
-                    </a>
-                    </li>
-                <li class="bar">
-                    <a href="education.html" target="_self">
-                        Education
-                    </a>
-                    </li>
-                <li class="symbol">
-                    <a href="https://www.linkedin.com/in/jaspercoleshood" target="_blank">
-                        <img src="pictures/linkedin-logo-3.png" height=45 width="50">
-                    </a>
-                    </li>
-                <li class="symbol">
-                    <a href="https://www.instagram.com/hasper_jood/" target="_blank">
-                        <img src="pictures/insta_logo.png" height=45 width="45">
-                    </a>
-                    </li>
+        <header class="site-header">
+            <nav class="topbar" aria-label="Main">
+                <a class="brand" href="index.html">
+                    <img src="pictures/icons/logo.png" alt="" width="100" height="100">
+                    Jasper Coles Hood
+                </a>
+                <ul class="nav-links">
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="education.html">Education</a></li>
                 </ul>
-            <br>
-        </div>
-        <div id="Intro">
-            <br>
-            <h1 id="heading">Projects</h1>
-            <br>
-            </div>
-        <div id="Description">
-            <h2><br>Personal Website:</h2>
-            <p>
-                This was website you are on now was a website I made completely custom. I have wanted
-                to learn HTML, CSS, and Javascript for a long time. So in summer 2025, I dove in, and 
-                created this website from scratch, without any templates or frameworks. I am definitely not
-                a design expert, so excuse any eccentricities, but I think it turned out pretty well. It 
-                is designed to have accessibility in mind, and show who I am in a professional and personal
-                capacity. All pictures and text are taken and written by myself.
-            </p>
-            <br>
-        </div>
-        <div id="Description">
-            <h2><br>Neural Network for California Housing Price Data:</h2>
-            <p>
-                For a data science course, I created a custom neural network, loss function, training loop, 
-                and prediction schema to try to predict housing costs in California based on a whole bunch of data.
-                Pytorch helped a lot here. 
-            </p>
-            <br>
-        </div>
-        <div id="Description">
-            <h2><br>Custom Lexer, Parser, Intepreter, and Compiler:</h2>
-            <p>
-                For a project in one of my CS courses, I was tasked with designing what was effectively
-                a custom language. I wrote my own lexer to tokenize input, parser to find token meaning and 
-                create a syntax tree, and an interpreter, to run the code. It was a fun project, and taught me
-                a lot about language structure.
-            </p>
-            <br>
-        </div>
-        <div id="Description">
-            <h2><br>Custom Malloc:</h2>
-            <p>
-                Another school project asked me to create my own version of malloc and free, which
-                required me to manually manage pages of memory, designating them, keeping track of them,
-                and then freeing them when they were not needed. 
-            </p>
-            <br>
-        </div>
-        <div id="Description">
-            <h2><br>Data Structures:</h2>
-            <p>
-                In my data structures class, I implemented many different data structures. Including, but not limited to,
-                a basic stack, a basic BST, a full B-tree (a huge pain in the ass, but rewarding), a full scapegoat tree (fun), and an
-                extended KD tree with k nearest neighbor lookup.
-            </p>
-            <br>
-        </div>
-        <div id="Description">
-            <h2><br>Custom Garbage Collector:</h2>
-            <p>
-                Another project was to make a custom garbage collector, in two different styles: 
-                1) reference counting, in which
-                every object had a its references counted, and when the count went to zero, the object was freed.
-                2) stop and copy, in which half of memory is alive, half is dead, and every once in a while, live elements
-                are copied to the dead side, the roles reverse, and any dead elements are marked as dead. Loooooots of pointer fun
-                in this project.
-            </p>
-            <br>
-        </div>
+                <ul class="social">
+                    <li><a href="https://www.linkedin.com/in/jaspercoleshood" target="_blank" rel="noopener"><img src="pictures/icons/linkedin.png" alt="LinkedIn" width="45" height="45"></a></li>
+                    <li><a href="https://www.instagram.com/hasper_jood/" target="_blank" rel="noopener"><img src="pictures/icons/instagram.png" alt="Instagram" width="45" height="45"></a></li>
+                    <li><a href="https://github.com/Jaspermoray" target="_blank" rel="noopener"><img src="pictures/icons/github.png" alt="GitHub" width="45" height="45"></a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="intro">
+                <h1>Projects</h1>
+            </section>
+
+            <section class="card">
+                <h2>Personal Website</h2>
+                <p>
+                    The website you are on now is one I made completely custom. I have wanted
+                    to learn HTML, CSS, and JavaScript for a long time. So in summer 2025, I dove in, and
+                    created this website from scratch, without any templates or frameworks. I am definitely not
+                    a design expert, so excuse any eccentricities, but I think it turned out pretty well. It
+                    is designed with accessibility in mind, and shows who I am in a professional and personal
+                    capacity. All pictures and text are taken and written by me.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Neural Network for California Housing Price Data</h2>
+                <p>
+                    For a data science course, I created a custom neural network, loss function, training loop,
+                    and prediction schema to try to predict housing costs in California based on a whole bunch of data.
+                    PyTorch helped a lot here.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Custom Lexer, Parser, Interpreter, and Compiler</h2>
+                <p>
+                    For a project in one of my CS courses, I was tasked with designing what was effectively
+                    a custom language. I wrote my own lexer to tokenize input, a parser to find token meaning and
+                    create a syntax tree, and an interpreter to run the code. It was a fun project, and taught me
+                    a lot about language structure.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Custom Malloc</h2>
+                <p>
+                    Another school project asked me to create my own version of malloc and free, which
+                    required me to manually manage pages of memory, designating them, keeping track of them,
+                    and then freeing them when they were not needed.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Data Structures</h2>
+                <p>
+                    In my data structures class, I implemented many different data structures, including, but not limited to,
+                    a basic stack, a basic BST, a full B-tree (a huge pain in the ass, but rewarding), a full scapegoat tree (fun), and an
+                    extended KD tree with k-nearest-neighbor lookup.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Custom Garbage Collector</h2>
+                <p>
+                    Another project was to make a custom garbage collector, in two different styles:
+                    1) reference counting, in which every object had its references counted, and when the count
+                    went to zero, the object was freed.
+                    2) stop and copy, in which half of memory is alive, half is dead, and every once in a while, live elements
+                    are copied to the dead side, the roles reverse, and any dead elements are marked as dead. Loooooots of pointer fun
+                    in this project.
+                </p>
+            </section>
+        </main>
     </body>
 </html>
