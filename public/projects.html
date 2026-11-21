@@ -1,99 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Projects | Jasper Coles Hood</title>
-        <meta name="description" content="Software projects by Jasper Coles Hood.">
-        <link rel="icon" href="pictures/icons/favicon-32.png" sizes="32x32">
-        <link rel="apple-touch-icon" href="pictures/icons/apple-touch-icon.png">
-        <link rel="stylesheet" href="style.css?v=300">
-    </head>
-    <body>
-        <header class="site-header">
-            <nav class="topbar" aria-label="Main">
-                <a class="brand" href="index.html">
-                    <img src="pictures/icons/logo.png" alt="" width="100" height="100">
-                    Jasper Coles Hood
-                </a>
-                <ul class="nav-links">
-                    <li><a href="projects.html" aria-current="page">Projects</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="education.html">Education</a></li>
-                </ul>
-                <ul class="social">
-                    <li><a href="https://www.linkedin.com/in/jaspercoleshood" target="_blank" rel="noopener"><img src="pictures/icons/linkedin.png" alt="LinkedIn" width="45" height="45"></a></li>
-                    <li><a href="https://www.instagram.com/hasper_jood/" target="_blank" rel="noopener"><img src="pictures/icons/instagram.png" alt="Instagram" width="45" height="45"></a></li>
-                    <li><a href="https://github.com/Jaspermoray" target="_blank" rel="noopener"><img src="pictures/icons/github.png" alt="GitHub" width="45" height="45"></a></li>
-                </ul>
-            </nav>
-        </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Projects · Jasper Coles Hood</title>
+  <meta name="description" content="Projects by Jasper Coles Hood: a Chesapeake Bay eutrophication game, a 240 fps tennis ball tracker, and more.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="pictures/icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="pictures/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=503">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="js/ocean.js?v=503" defer></script>
+  <script src="js/lightbox.js?v=503" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="sea" aria-hidden="true"></div>
+  <div class="page">
+    <header class="bar glass">
+      <a class="brand" href="index.html"><img src="pictures/icons/logo.png" alt="" width="44" height="44"><span>Jasper Coles Hood</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="depth" title="How far down the page you are">
+        <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v9M2.5 6.5 6 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>depth <b id="depth">0.5</b> m</span>
+      </div>
+    </header>
 
-        <main>
-            <section class="intro">
-                <h1>Projects</h1>
-            </section>
+    <main id="main">
 
-            <section class="card">
-                <h2>Personal Website</h2>
-                <p>
-                    The website you are on now is one I made completely custom. I have wanted
-                    to learn HTML, CSS, and JavaScript for a long time. So in summer 2025, I dove in, and
-                    created this website from scratch, without any templates or frameworks. I am definitely not
-                    a design expert, so excuse any eccentricities, but I think it turned out pretty well. It
-                    is designed with accessibility in mind, and shows who I am in a professional and personal
-                    capacity. All pictures and text are taken and written by me.
-                </p>
-            </section>
+      <div class="bento">
+        <section class="tile glass hero page-hero vt-projects">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Projects</p>
+          <h1>Things I've built</h1>
+          <p class="lede">Some for research, some for class, and some because I wanted a number nobody would give me.</p>
+        </section>
 
-            <section class="card">
-                <h2>Neural Network for California Housing Price Data</h2>
-                <p>
-                    For a data science course, I created a custom neural network, loss function, training loop,
-                    and prediction schema to try to predict housing costs in California based on a whole bunch of data.
-                    PyTorch helped a lot here.
-                </p>
-            </section>
+        <section class="tile glass span-6" id="bay-game" aria-labelledby="bay-h">
+          <div class="split">
+            <div>
+              <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13h.01"/></svg><span class="status">In development</span></p>
+              <h2 id="bay-h">A Chesapeake Bay eutrophication game</h2>
+              <p class="meta">Godot 4 · GDScript · Python · since October 2026</p>
+              <p>An educational game: sail a traditional Chesapeake boat around the bay, sample the water, and design a community of real native organisms, gene by gene, to bring a struggling region back into balance. The goal is balance, not minimization. Too many nutrients cause blooms and dead zones; too few starve the food web.</p>
+              <p>Underneath is a real biogeochemistry model built from the literature: trait-based plankton inspired by Coles et al. (2017, <i>Science</i>), measured thermal curves for each lineage, summer stratification, and sediments that release phosphorus when the bottom water loses oxygen. It runs on Chesapeake Bay Program monitoring data, USGS river flow and NASA weather. Every equation is prototyped and cited in Python, then ported to GDScript with the Python results as the test.</p>
+            </div>
+            <figure>
+              <a class="paper" href="pictures/projects/cb-calibration.png" data-lightbox="bay" data-caption="Model vs. observations, mid-bay deep channel, 2001 to 2024">
+                <img src="pictures/projects/cb-calibration.png" width="1600" height="1371" alt="Five stacked time series from 2001 to 2024 comparing the model (blue lines) with Chesapeake Bay Program observations (orange dots) for bottom oxygen, surface chlorophyll, surface nitrate, bottom ammonium and bottom phosphate" loading="lazy">
+              </a>
+              <figcaption>Real model output against monitoring data: mid-bay deep channel, 2001 to 2024. Click to enlarge.</figcaption>
+            </figure>
+          </div>
+          <h3 style="margin-top:16px">The cascade the game teaches</h3>
+          <ol class="flow" aria-label="Eutrophication cascade">
+            <li><b>Nutrients</b><span>runoff from land and rivers</span></li>
+            <li><b>Algal bloom</b><span>phytoplankton take off</span></li>
+            <li><b>Shaded water</b><span>less light reaches the bed</span></li>
+            <li><b>Seagrass loss</b><span>underwater grasses die back</span></li>
+            <li><b>Decomposition</b><span>bacteria use up oxygen</span></li>
+            <li><b>Dead zone</b><span>bottom water goes hypoxic</span></li>
+          </ol>
+          <div class="stats">
+            <div class="stat"><b>24 yrs</b><span>of real conditions the model is tested against</span></div>
+            <div class="stat"><b>3</b><span>public data sources: CBP, USGS, NASA</span></div>
+            <div class="stat"><b>12k+</b><span>lines of model and game code</span></div>
+            <div class="stat"><b>2</b><span>modes: explore the bay, design a community</span></div>
+          </div>
+        </section>
 
-            <section class="card">
-                <h2>Custom Lexer, Parser, Interpreter, and Compiler</h2>
-                <p>
-                    For a project in one of my CS courses, I was tasked with designing what was effectively
-                    a custom language. I wrote my own lexer to tokenize input, a parser to find token meaning and
-                    create a syntax tree, and an interpreter to run the code. It was a fun project, and taught me
-                    a lot about language structure.
-                </p>
-            </section>
+        <section class="tile glass span-6" id="tennis-tracker" aria-labelledby="tt-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg><span class="status">In progress</span></p>
+          <h2 id="tt-h">Tennis ball speed &amp; spin tracker</h2>
+          <p class="meta">Python · OpenCV · PyAV · Android · scrcpy protocol</p>
+          <p>Radar guns give you speed but not spin. So I'm building my own tracker: a Pixel 9a films the court at 240 frames per second, the video streams live to a MacBook, and custom Python finds the ball and measures its speed. Spin comes next, from dots drawn on the ball.</p>
+          <ol class="flow" aria-label="Tracker pipeline">
+            <li><b>Phone camera</b><span>1080p at 238 fps</span></li>
+            <li><b>Wired link</b><span>adb over Ethernet, ~107 Mbps</span></li>
+            <li><b>Custom receiver</b><span>speaks scrcpy, keeps each frame's timestamp</span></li>
+            <li><b>Ring buffer</b><span>2 s of decoded frames</span></li>
+            <li><b>Detect &amp; fit</b><span>ball position against time</span></li>
+            <li><b>Courtside display</b><span>big numbers on any device</span></li>
+          </ol>
+          <div class="stats">
+            <div class="stat"><b>238.2</b><span>frames per second, measured</span></div>
+            <div class="stat"><b>4.2 ms</b><span>median gap between frames</span></div>
+            <div class="stat"><b>107 Mbps</b><span>sustained over a wired link</span></div>
+            <div class="stat"><b>~50 ms</b><span>behind real time</span></div>
+          </div>
+          <div class="split">
+            <div>
+              <h3>Progress</h3>
+              <ul class="steps">
+                <li class="done"><div><b>Stream</b> <span>240 fps from the phone with per-frame timestamps, no custom app</span></div></li>
+                <li class="done"><div><b>Receive</b> <span>live decoder, ring buffer and health monitoring, tested on the real phone</span></div></li>
+                <li class="done"><div><b>Display</b> <span>a big-number readout legible from 30 to 40 feet</span></div></li>
+                <li class="next"><div><b>Speed</b> <span>detect the ball, calibrate pixels to metres, fit position against time</span></div></li>
+                <li><div><b>Spin</b> <span>track dots on the ball and fit its rotation</span></div></li>
+              </ul>
+              <p class="muted small">The phone actually runs at 238.2 fps, not 240, which is why every speed calculation uses the frame's own timestamp instead of an assumed frame rate.</p>
+            </div>
+            <figure>
+              <div class="display-demo" role="img" aria-label="Display layout showing 112 miles per hour and 2,850 rpm as a test reading">
+                <div><b>112</b><span>mph</span></div>
+                <div><b>2,850</b><span>rpm</span></div>
+              </div>
+              <figcaption>The courtside display layout, with a test reading rather than a measured shot.</figcaption>
+            </figure>
+          </div>
+        </section>
 
-            <section class="card">
-                <h2>Custom Malloc</h2>
-                <p>
-                    Another school project asked me to create my own version of malloc and free, which
-                    required me to manually manage pages of memory, designating them, keeping track of them,
-                    and then freeing them when they were not needed.
-                </p>
-            </section>
+        <section class="tile glass span-3" id="website" aria-labelledby="web-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>HTML · CSS · JavaScript</p>
+          <h2 id="web-h">This website</h2>
+          <p>Built by hand, with no frameworks or templates. The background is a small simulation: each neuron has dendrites and an axon, action potentials run down axons to synapses, postsynaptic potentials travel back along dendrites, and a neuron fires when enough input arrives close together in space and time. The light is a WebGL caustics shader.</p>
+          <button type="button" data-play>Play with the neurons</button>
+        </section>
 
-            <section class="card">
-                <h2>Data Structures</h2>
-                <p>
-                    In my data structures class, I implemented many different data structures, including, but not limited to,
-                    a basic stack, a basic BST, a full B-tree (a huge pain in the ass, but rewarding), a full scapegoat tree (fun), and an
-                    extended KD tree with k-nearest-neighbor lookup.
-                </p>
-            </section>
+        <section class="tile glass span-3" id="school" aria-labelledby="school-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Coursework projects</p>
+          <h2 id="school-h">From class</h2>
+          <ul class="plain">
+            <li><b>Housing-price neural network</b> <span class="tag">PyTorch</span><br><span class="muted small">Custom network, loss and training loop on California housing data.</span></li>
+            <li><b>Lexer, parser &amp; interpreter</b> <span class="tag">languages</span><br><span class="muted small">A small language, from tokens to a syntax tree to running code.</span></li>
+            <li><b>Malloc &amp; free</b> <span class="tag">systems</span><br><span class="muted small">Managing pages of memory by hand.</span></li>
+            <li><b>Garbage collectors</b> <span class="tag">systems</span><br><span class="muted small">Reference counting and stop-and-copy.</span></li>
+            <li><b>B-tree, scapegoat tree, KD-tree</b> <span class="tag">data structures</span><br><span class="muted small">Including k-nearest-neighbour lookup.</span></li>
+          </ul>
+        </section>
 
-            <section class="card">
-                <h2>Custom Garbage Collector</h2>
-                <p>
-                    Another project was to make a custom garbage collector, in two different styles:
-                    1) reference counting, in which every object had its references counted, and when the count
-                    went to zero, the object was freed.
-                    2) stop and copy, in which half of memory is alive, half is dead, and every once in a while, live elements
-                    are copied to the dead side, the roles reverse, and any dead elements are marked as dead. Loooooots of pointer fun
-                    in this project.
-                </p>
-            </section>
-        </main>
-    </body>
+        <section class="tile glass span-6" aria-labelledby="skills-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0 5 5L11 19a2.1 2.1 0 0 1-3-3l8.5-8.5a4 4 0 0 1-2-2zM5 5l3 3"/></svg>Skills</p>
+          <h2 id="skills-h">Languages &amp; tools</h2>
+          <ul class="chips mono">
+            <li>Python</li><li>C</li><li>C++</li><li>Java</li><li>Rust</li><li>OCaml</li><li>MATLAB</li><li>R</li><li>x86 assembly</li><li>GDScript</li><li>JavaScript</li>
+            <li>PyTorch</li><li>TensorFlow</li><li>pandas</li><li>Matplotlib</li><li>OpenCV</li><li>PostgreSQL</li><li>Git</li><li>Godot</li><li>Arduino</li><li>3D printing</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="foot glass">
+      <span>© 2026 Jasper Coles Hood · Hand-built, no frameworks</span>
+      <button type="button" data-play>Play with the neurons</button>
+    </footer>
+  </div>
+</body>
 </html>

@@ -1,115 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Research | Jasper Coles Hood</title>
-        <meta name="description" content="Neuroscience and biology research by Jasper Coles Hood.">
-        <link rel="icon" href="pictures/icons/favicon-32.png" sizes="32x32">
-        <link rel="apple-touch-icon" href="pictures/icons/apple-touch-icon.png">
-        <link rel="stylesheet" href="style.css?v=300">
-    </head>
-    <body>
-        <header class="site-header">
-            <nav class="topbar" aria-label="Main">
-                <a class="brand" href="index.html">
-                    <img src="pictures/icons/logo.png" alt="" width="100" height="100">
-                    Jasper Coles Hood
-                </a>
-                <ul class="nav-links">
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="research.html" aria-current="page">Research</a></li>
-                    <li><a href="education.html">Education</a></li>
-                </ul>
-                <ul class="social">
-                    <li><a href="https://www.linkedin.com/in/jaspercoleshood" target="_blank" rel="noopener"><img src="pictures/icons/linkedin.png" alt="LinkedIn" width="45" height="45"></a></li>
-                    <li><a href="https://www.instagram.com/hasper_jood/" target="_blank" rel="noopener"><img src="pictures/icons/instagram.png" alt="Instagram" width="45" height="45"></a></li>
-                    <li><a href="https://github.com/Jaspermoray" target="_blank" rel="noopener"><img src="pictures/icons/github.png" alt="GitHub" width="45" height="45"></a></li>
-                </ul>
-            </nav>
-        </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Research · Jasper Coles Hood</title>
+  <meta name="description" content="Research by Jasper Coles Hood: channel capacity in the brain, foveal V1 modeling, crayfish neurobiology and ocean drifters.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="pictures/icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="pictures/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=503">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="js/ocean.js?v=503" defer></script>
+  <script src="js/figures.js?v=503" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="sea" aria-hidden="true"></div>
+  <div class="page">
+    <header class="bar glass">
+      <a class="brand" href="index.html"><img src="pictures/icons/logo.png" alt="" width="44" height="44"><span>Jasper Coles Hood</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html" aria-current="page">Research</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="depth" title="How far down the page you are">
+        <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v9M2.5 6.5 6 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>depth <b id="depth">0.5</b> m</span>
+      </div>
+    </header>
 
-        <main>
-            <section class="intro">
-                <h1>Research</h1>
-            </section>
+    <main id="main">
 
-            <section class="card">
-                <h2>Neurotheory Lab</h2>
-                <p>
-                    Currently, I work in the UMD Neurotheory Lab under Dr. Dan Butts. Our lab is currently focused
-                    on visual neurons which correspond to retinal foveal cells.
-                </p>
-                <p>Our eyes are moving around constantly, even when we think we are focused on a point. This,
-                    coupled with the fact that foveal receptors see only about 0.008 degrees of the whole visual field,
-                    makes connecting visual stimuli to neural responses very difficult without incredibly precise eye
-                    tracking. Any tiny movement of the eye will cause receptors to see different parts of
-                    the visual field, changing the downstream neural responses. And if you can't correct for this, you can't
-                    make an accurate model. Luckily, a lab we collaborate with has developed just this kind of precise eye tracking,
-                    and it is my responsibility to make sense of the data, and build the models to be published.
-                </p>
-                <p>
-                    This includes building a data pipeline to process the raw data, creating visualizations to understand the data,
-                    filtering bad trials automatically and manually, finding receptive fields, building linear and quadratic
-                    models, and then plugging as much data as we can get into large convolutional networks. Then, I analyze how
-                    the models perform under different parameters, and optimize them. It's a lot of fun, and endlessly interesting.
-                </p>
-            </section>
+      <div class="bento">
+        <section class="tile glass hero page-hero vt-research">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>Research</p>
+          <h1>How neural systems process information</h1>
+          <p class="lede">From single foveal neurons in macaque V1 to information flow between whole brain regions, I build models that predict what neurons do while staying interpretable enough to tell us why.</p>
+        </section>
 
-            <section class="card">
-                <h2>Herberholz Lab</h2>
-                <p>
-                    For the past two years, I worked in the UMD Herberholz Lab under Dr. Jens Herberholz. That lab is multifaceted,
-                    having projects on the genetics, microbiota, and neurobiology of crayfish. But my work there was in chronic
-                    intermittent ethanol exposure, or CIEE.
-                </p>
-                <p>Why crayfish? Crayfish are a unique model organism for two reasons. First, they have much larger neurons than mammals,
-                    making techniques like dissection and electrophysiology easier and more replicable. Second, they produce unique
-                    and stereotyped behaviors in response to alcohol, which can be quantified, analyzed, and compared to neural responses.
-                    This makes them a great model organism for studying the neural basis of how alcohol affects neurons, and could be important
-                    to understanding and treating disorders like alcohol abuse.
-                </p>
-                <p>
-                    My experiments involved exposing crayfish to ethanol baths once a day for weeks, and then measuring their behavior and hemolymph.
-                    I was interested in whether they show sensitization or habituation to ethanol over time.
-                    The results were not statistically significant, but I did find some interesting trends that could be explored in the future.
-                    The response was non-linear, and requires more data.
-                </p>
-            </section>
+        <section class="tile glass span-3" id="inspire" aria-labelledby="inspire-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 12h4l2-6 3 12 3-9 2 3h6"/></svg>Now · Sept 2026 to present</p>
+          <h2 id="inspire-h">INSPIRE Lab</h2>
+          <p class="meta">Faculty Research Assistant · Dr. Nan Xu, Bioengineering, UMD</p>
+          <p>How much information can one brain region send another, and how does that change from moment to moment? We measure effective connectivity as information-channel capacity.</p>
+          <ul class="ticks">
+            <li>Designed and ran dynamic causal modeling (DCM) simulations of fMRI to validate the channel-capacity measure, and wrote the paper's validation section.</li>
+            <li>Implemented channel-capacity analysis for simultaneous calcium imaging and fMRI in mice, to study visual processing.</li>
+            <li>On a team building a deep learning model that turns EEG signals into images, for Neural Interfaces 2026.</li>
+          </ul>
+          <figure>
+            <svg class="viz" data-fig="network" role="img" aria-label="Illustration of six brain regions connected by directed arrows of different widths"></svg>
+            <figcaption>Illustration: regions as nodes, directed links weighted by channel capacity. Not real data.</figcaption>
+          </figure>
+        </section>
 
-            <section class="card">
-                <h2>Coles Lab</h2>
-                <p>
-                    In 2021, before college, I worked under Dr. Victoria Coles at Horn Point Laboratory, on a currently ongoing project to create cheap,
-                    mass-producible, small-scale GPS drifter instruments to study ocean currents.
-                </p>
-                <p>They are mainly designed for small to medium scale areas like the Chesapeake Bay, and could illuminate
-                    the behaviors of currents which are heavily affected by complex topographical features and tides.
-                    They are also designed to be customizable to study salinity and temperature. My work on them was to improve the
-                    accuracy of the RF signal, and add several new features, like current location tracking and a low power mode. I also
-                    worked on the data science side, making a pipeline to dump data, clean it, and visualize it in conjunction with
-                    satellite imagery.
-                </p>
-            </section>
+        <section class="tile glass span-3" id="neurotheory" aria-labelledby="nt-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>May 2025 to present</p>
+          <h2 id="nt-h">Neurotheory Lab</h2>
+          <p class="meta">Research Intern · Dr. Daniel Butts, Neuroscience, UMD</p>
+          <p>Our eyes never hold still. Even while we fixate, tiny movements shift what each foveal receptor sees, so linking a stimulus to a V1 neuron's response takes extremely precise eye tracking. With that tracking from a collaborating lab, I model foveal neurons in V1.</p>
+          <ul class="ticks">
+            <li>Writing a paper on a new model layer that corrects for slow drift in neural responses across long recordings.</li>
+            <li>Designing and tuning neural network architectures that predict V1 responses to random stimuli, to understand hierarchical foveal processing.</li>
+            <li>Built a Python pipeline that cleans electrophysiology data automatically and by hand, speeding up processing and improving model performance.</li>
+          </ul>
+          <figure>
+            <svg class="viz" data-fig="drift" role="img" aria-label="Illustration: a neuron's response drifts across trials; a dashed static model misses the drift and a solid model with a drift layer follows it"></svg>
+            <figcaption>Illustration: a response drifting over a long recording, and a model that tracks it. Not real data.</figcaption>
+          </figure>
+        </section>
 
-            <section class="card">
-                <h2>Host-Pathogen Interactions Lab</h2>
-                <p>
-                    In 2022, I worked under Dr. Jessica O'Hara, in a two-semester research course, studying bacteriophage genetics.
-                </p>
-                <p>
-                    I worked in a group setting, studying how knocking out specific E. coli genes made them more or less vulnerable to several
-                    strains of bacteriophage. The experiments were heavily structured, but taught me important lab skills, and introduced me
-                    to experiment design and microbiology. Our results showed minor changes to E. coli growth rate when the FumA and FumC genes were
-                    knocked out. These genes are involved in the TCA cycle, and could affect the energy available to the cell to defend against phage infection.
-                </p>
-                <p>
-                    Broadly, the lab's mission is to learn more about bacteriophage, because of their potential to fight infection.
-                    In today's world, antibiotic resistance is a growing problem, and bacteriophage could be a solution.
-                    The research is still new, because bacteriophage are very specific to the bacteria they infect. But it is a growing field,
-                    and bacteriophage therapy has already saved lives. Studying them was a really enlightening experience.
-                </p>
-            </section>
-        </main>
-    </body>
+        <section class="tile glass span-6" id="publications" aria-labelledby="pub-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/></svg>Publications &amp; presentations</p>
+          <h2 id="pub-h">Papers and posters</h2>
+          <ul class="pubs">
+            <li>Channel capacity for time-resolved effective connectivity in functional neuroimaging.
+              <span class="venue">Jian, J., Li, B., Kang, J., <b>Coles Hood, J. M.</b>, Multezem, N., Mandino, F., Lake, E., &amp; Xu, N. · bioRxiv, 2026 · preprint, under review · <a href="https://doi.org/10.64898/2026.03.28.714906" target="_blank" rel="noopener">doi:10.64898/2026.03.28.714906</a></span></li>
+            <li>A drift layer for modeling nonstationary neural responses in large-scale recordings.
+              <span class="venue"><b>Coles Hood, J.</b> &amp; Butts, D. · in preparation</span></li>
+            <li>Modulating the motor neuron: ethanol, TEA, and crayfish neural signaling.
+              <span class="venue">Saraiya, R., Thompson, S., Knight, S., <b>Coles Hood, J.</b> · poster, UMD Undergraduate Research Fair, April 2026</span></li>
+            <li>Effects of FumA and FumC gene disruption on the oxidative TCA cycle and their implications for <i>E. coli</i> growth and phage replication.
+              <span class="venue"><b>Coles Hood, J.</b>, Guhl, A., Hagi, A., Sarsharzadeh, S. · poster, UMD Undergraduate Research Fair, April 2024</span></li>
+          </ul>
+        </section>
+
+        <section class="tile glass span-3" id="herberholz" aria-labelledby="hb-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M8 9a4 4 0 0 1 8 0"/></svg>Jan 2023 to Dec 2024</p>
+          <h2 id="hb-h">Herberholz Lab</h2>
+          <p class="meta">Research Intern · Dr. Jens Herberholz, Psychology, UMD</p>
+          <p>Crayfish have large, accessible neurons and stereotyped responses to alcohol, which makes them a good model for how ethanol changes neural circuits. I studied chronic intermittent ethanol exposure: daily ethanol baths for weeks, then measuring behaviour and hemolymph to look for sensitization or tolerance.</p>
+          <ul class="ticks">
+            <li>Designed and ran the exposure experiments.</li>
+            <li>Wrote Python to sort large coordinate datasets into stereotyped behaviours.</li>
+            <li>Adapted machine-learning tracking software for hundreds of hours of video, halving processing time.</li>
+          </ul>
+          <figure>
+            <svg class="viz" data-fig="track" role="img" aria-label="Illustration of an animal's path in a tank, mostly walking with a few long escape jumps"></svg>
+            <figcaption>Illustration: a tracked path split into behaviours. Not real data.</figcaption>
+          </figure>
+        </section>
+
+        <section class="tile glass span-3" id="coles" aria-labelledby="cl-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3v14M11 4l7 11h-7M11 6 5 15h6M3 19c3 2 15 2 18 0"/></svg>Nov 2021 to Mar 2022</p>
+          <h2 id="cl-h">Coles Lab</h2>
+          <p class="meta">Research Intern · Dr. Victoria Coles, Oceanography, UMCES Horn Point Laboratory</p>
+          <p>Before college, I worked on cheap, mass-producible GPS drifters for measuring currents, temperature, and salinity in places like the Chesapeake Bay, where tides and shorelines shape the flow.</p>
+          <ul class="ticks">
+            <li>Improved the drifters' RF location tracking in Arduino and added on-demand location recall.</li>
+            <li>Wrote Python to organize, smooth, and extract drifter tracks for research, viewed against satellite imagery.</li>
+          </ul>
+          <figure>
+            <svg class="viz" data-fig="drifter" role="img" aria-label="Illustration of a drifter track looping with the tide between two shorelines"></svg>
+            <figcaption>Illustration: a drifter's GPS fixes looping with the tide. Not real data.</figcaption>
+          </figure>
+        </section>
+
+        <section class="tile glass span-3" id="ohara" aria-labelledby="hp-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Aug 2022 to May 2023</p>
+          <h2 id="hp-h">Host-Pathogen Interactions Lab</h2>
+          <p class="meta">Research Student · Dr. Jessica O'Hara, Microbiology, UMD</p>
+          <p>Bacteriophages may help fight antibiotic-resistant infections. Our group tested how knocking out <i>E. coli</i> genes changes their vulnerability to phage, and found small growth effects when FumA and FumC, two TCA-cycle genes, were disrupted. I presented the poster at the UMD Undergraduate Research Fair.</p>
+          <p class="muted small">Plating, serial dilutions, spectrophotometry and plaque assays.</p>
+        </section>
+
+        <section class="tile glass span-3" aria-labelledby="methods-h">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0 5 5L11 19a2.1 2.1 0 0 1-3-3l8.5-8.5a4 4 0 0 1-2-2zM5 5l3 3"/></svg>Methods &amp; tools</p>
+          <h2 id="methods-h">What I work with</h2>
+          <ul class="chips">
+            <li>Intra- &amp; extracellular electrophysiology</li>
+            <li>fMRI simulation (DCM)</li>
+            <li>Calcium imaging analysis</li>
+            <li>EEG decoding</li>
+            <li>Convolutional neural networks</li>
+            <li>Behavioural tracking</li>
+            <li>PyTorch</li><li>TensorFlow</li><li>Python</li><li>MATLAB</li><li>R</li>
+          </ul>
+          <p class="muted small" style="margin-top:12px">Funded in part by BSOS Summer Scholars undergraduate research awards (2023, 2024).</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="foot glass">
+      <span>© 2026 Jasper Coles Hood · Hand-built, no frameworks</span>
+      <button type="button" data-play>Play with the neurons</button>
+    </footer>
+  </div>
+</body>
 </html>

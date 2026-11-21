@@ -1,39 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Page Not Found | Jasper Coles Hood</title>
-        <meta name="description" content="Page not found.">
-        <link rel="icon" href="pictures/icons/favicon-32.png" sizes="32x32">
-        <link rel="apple-touch-icon" href="pictures/icons/apple-touch-icon.png">
-        <link rel="stylesheet" href="style.css?v=300">
-    </head>
-    <body>
-        <header class="site-header">
-            <nav class="topbar" aria-label="Main">
-                <a class="brand" href="index.html">
-                    <img src="pictures/icons/logo.png" alt="" width="100" height="100">
-                    Jasper Coles Hood
-                </a>
-                <ul class="nav-links">
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="education.html">Education</a></li>
-                </ul>
-                <ul class="social">
-                    <li><a href="https://www.linkedin.com/in/jaspercoleshood" target="_blank" rel="noopener"><img src="pictures/icons/linkedin.png" alt="LinkedIn" width="45" height="45"></a></li>
-                    <li><a href="https://www.instagram.com/hasper_jood/" target="_blank" rel="noopener"><img src="pictures/icons/instagram.png" alt="Instagram" width="45" height="45"></a></li>
-                    <li><a href="https://github.com/Jaspermoray" target="_blank" rel="noopener"><img src="pictures/icons/github.png" alt="GitHub" width="45" height="45"></a></li>
-                </ul>
-            </nav>
-        </header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found · Jasper Coles Hood</title>
+  <meta name="description" content="Page not found.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="pictures/icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="pictures/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=503">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="js/ocean.js?v=503" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="sea" aria-hidden="true"></div>
+  <div class="page">
+    <header class="bar glass">
+      <a class="brand" href="index.html"><img src="pictures/icons/logo.png" alt="" width="44" height="44"><span>Jasper Coles Hood</span></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="depth" title="How far down the page you are">
+        <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v9M2.5 6.5 6 10l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>depth <b id="depth">0.5</b> m</span>
+      </div>
+    </header>
 
-        <main>
-            <section class="intro">
-                <h1>Page not found</h1>
-                <p>Sorry, that page doesn't exist (yet). <a href="index.html">Head back home</a>.</p>
-            </section>
-        </main>
-    </body>
+    <main id="main">
+
+      <div class="bento">
+        <section class="tile glass hero page-hero">
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M8 9a4 4 0 0 1 8 0"/></svg>Lost at sea</p>
+          <h1>Page not found</h1>
+          <p class="lede">That page doesn't exist. Try the <a href="index.html">home page</a>, or stay a while and click the water.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="foot glass">
+      <span>© 2026 Jasper Coles Hood · Hand-built, no frameworks</span>
+      <button type="button" data-play>Play with the neurons</button>
+    </footer>
+  </div>
+</body>
 </html>
