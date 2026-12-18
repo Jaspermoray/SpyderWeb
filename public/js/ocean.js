@@ -4,7 +4,7 @@
 (() => {
   const root = document.documentElement;
   const reduceMQ = matchMedia("(prefers-reduced-motion: reduce)");
-  const state = { ripple: true, neurons: true, paused: reduceMQ.matches, play: false, radius: 140, conn: 0.3 };
+  const state = { ripple: true, neurons: true, paused: reduceMQ.matches, play: false, radius: 140, conn: 0.3, spont: 0.6 };
   // background layers are created here so pages only need to include this script
   const ensure = (id, tag, cls) => {
     let el = document.getElementById(id);
@@ -110,7 +110,7 @@
   const lctx = layer.getContext("2d");
   let W = 0, H = 0, dpr = 1;
   let neurons = [], branches = [], axonSegs = [], aps = [], psps = [], flashes = [], rings = [];
-  const SPONT = 0.012;                              // spontaneous firings per neuron per second
+  const SPONT = 0.012;                              // spontaneous firings per neuron per second at 100%
   // excitation/inhibition balance (window.__P lets a test page override these)
   const P = Object.assign({ eW: 1.05, iW: 3.5, shunt: 3, gTau: 0.4 }, window.__P || {});
   const MAX_TRAVELERS = 750;
@@ -395,7 +395,7 @@
       n.touch = Math.max(0, n.touch - dt);
       n.v *= Math.exp(-dt / 0.35);
       n.g = (n.g || 0) * Math.exp(-dt / P.gTau);       // inhibitory conductance
-      if (n.v > -0.2 && Math.random() < SPONT * dt) fire(n);   // spontaneous background firing, silenced while inhibited
+      if (n.v > -0.2 && Math.random() < SPONT * state.spont * dt) fire(n);   // spontaneous background firing, silenced while inhibited
     }
     for (const b of branches) { b.v *= Math.exp(-dt / 0.15); b.refr = Math.max(0, b.refr - dt); b.glow = Math.max(0, b.glow - dt * 2); }
     for (const s of axonSegs) s.glow = Math.max(0, s.glow - dt * 1.6);
@@ -590,8 +590,12 @@
         <input type="range" id="conn" min="0" max="100" step="5" value="30">
         <output id="connOut" for="conn">30%</output>
       </label>
+      <label class="radius" for="spont">Background activity
+        <input type="range" id="spont" min="0" max="300" step="10" value="60">
+        <output id="spontOut" for="spont">60%</output>
+      </label>
       <button type="button" id="tPlay" aria-pressed="false">Hide content</button>
-      <p class="hint">Click open water to fire neurons; activity spreads through their synapses. Pink cells are inhibitory interneurons that keep it in check. Connectivity grows the trees.</p>
+      <p class="hint">Click open water to fire neurons; activity spreads through their synapses. Pink cells are inhibitory interneurons that keep it in check. Connectivity grows the trees; background activity sets how often neurons fire on their own.</p>
     </div>
     <button type="button" class="ctl-toggle glass" aria-expanded="false" aria-controls="ctl-panel">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>
@@ -635,6 +639,12 @@
     if (connPending) return;
     connPending = true;
     requestAnimationFrame(() => { connPending = false; try { wire(); redrawStill(); } catch (err) { console.error(err); } });
+  });
+
+  const spontIn = $("spont"), spontOut = $("spontOut");
+  spontIn.addEventListener("input", () => {
+    state.spont = +spontIn.value / 100;
+    spontOut.textContent = spontIn.value + "%";
   });
 
   // theme: auto (follows the OS), day or night; remembered between visits
