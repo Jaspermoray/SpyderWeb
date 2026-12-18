@@ -668,6 +668,37 @@
     catch (e) { btn.textContent = txt; reset(); }
   }));
 
+  // videos: no control bar, just a centred play button while paused; click the video to pause
+  document.querySelectorAll("main video:not([data-native])").forEach(v => {
+    const wrap = document.createElement("span");
+    wrap.className = "vid";
+    v.before(wrap); wrap.appendChild(v);
+    v.controls = false;
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.className = "vid-play";
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
+    wrap.appendChild(btn);
+    const fs = document.createElement("button");
+    fs.type = "button"; fs.className = "vid-fs"; fs.setAttribute("aria-label", "Show video full screen");
+    fs.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>';
+    wrap.appendChild(fs);
+    fs.addEventListener("click", () => {
+      if (v.requestFullscreen) v.requestFullscreen().then(() => { v.controls = true; }).catch(() => {});
+      else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+    });
+    document.addEventListener("fullscreenchange", () => { if (document.fullscreenElement !== v) v.controls = false; });
+    const sync = () => {
+      const paused = v.paused && !(v.autoplay && v.readyState < 3 && !v.dataset.touched);
+      wrap.classList.toggle("is-paused", paused);
+      btn.setAttribute("aria-label", (paused ? "Play" : "Pause") + " video");
+    };
+    const toggle = () => { v.dataset.touched = "1"; if (v.paused) { if (v.preload === "none") v.preload = "auto"; v.play(); } else v.pause(); };
+    btn.addEventListener("click", toggle);
+    v.addEventListener("click", toggle);
+    ["play", "playing", "pause", "canplay"].forEach(e => v.addEventListener(e, sync));
+    sync();
+  });
+
   // bubbles on tile hover
   if (!reduceMQ.matches) document.querySelectorAll(".tile").forEach(tile => {
     let cool = 0;

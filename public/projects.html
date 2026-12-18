@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=503">
+  <link rel="stylesheet" href="style.css?v=523">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-  <script src="js/ocean.js?v=503" defer></script>
-  <script src="js/lightbox.js?v=503" defer></script>
+  <script src="js/ocean.js?v=523" defer></script>
+  <script src="js/lightbox.js?v=523" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -26,6 +26,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="research.html">Research</a></li>
+          <li><a href="education.html">Education</a></li>
           <li><a href="projects.html" aria-current="page">Projects</a></li>
           <li><a href="hobbies.html">Hobbies</a></li>
           <li><a href="photos.html">Photos</a></li>
@@ -42,19 +43,18 @@
 
       <div class="bento">
         <section class="tile glass hero page-hero vt-projects">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Projects</p>
-          <h1>Things I've built</h1>
-          <p class="lede">Some for research, some for class, and some because I wanted a number nobody would give me.</p>
+          <h1><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Projects</h1>
+          <p class="lede">Independent software projects, and coursework projects across systems, networking, programming languages, databases, bioinformatics, machine learning and computational neuroscience.</p>
         </section>
 
         <section class="tile glass span-6" id="bay-game" aria-labelledby="bay-h">
           <div class="split">
             <div>
-              <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13h.01"/></svg><span class="status">In development</span></p>
-              <h2 id="bay-h">A Chesapeake Bay eutrophication game</h2>
-              <p class="meta">Godot 4 · GDScript · Python · since October 2026</p>
-              <p>An educational game: sail a traditional Chesapeake boat around the bay, sample the water, and design a community of real native organisms, gene by gene, to bring a struggling region back into balance. The goal is balance, not minimization. Too many nutrients cause blooms and dead zones; too few starve the food web.</p>
-              <p>Underneath is a real biogeochemistry model built from the literature: trait-based plankton inspired by Coles et al. (2017, <i>Science</i>), measured thermal curves for each lineage, summer stratification, and sediments that release phosphorus when the bottom water loses oxygen. It runs on Chesapeake Bay Program monitoring data, USGS river flow and NASA weather. Every equation is prototyped and cited in Python, then ported to GDScript with the Python results as the test.</p>
+              <h2 id="bay-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13h.01"/></svg>A Chesapeake Bay eutrophication game</h2>
+              <p><span class="status">In development</span></p>
+              <p class="meta">Godot 4 · GDScript · Python</p>
+              <p>An educational game in which players sail a traditional Chesapeake Bay boat, sample water quality, and design a community of native organisms to restore a region's nutrient balance. Too many nutrients produce algal blooms and dead zones; too few starve the food web.</p>
+              <p>The simulation is a biogeochemical model built from the published literature, including trait-based plankton after Coles et al. (2017, <i>Science</i>), seasonal stratification, and sediment phosphorus release under hypoxia. It is calibrated against 24 years of Chesapeake Bay Program, USGS and NASA data.</p>
             </div>
             <figure>
               <a class="paper" href="pictures/projects/cb-calibration.png" data-lightbox="bay" data-caption="Model vs. observations, mid-bay deep channel, 2001 to 2024">
@@ -63,86 +63,72 @@
               <figcaption>Real model output against monitoring data: mid-bay deep channel, 2001 to 2024. Click to enlarge.</figcaption>
             </figure>
           </div>
-          <h3 style="margin-top:16px">The cascade the game teaches</h3>
-          <ol class="flow" aria-label="Eutrophication cascade">
-            <li><b>Nutrients</b><span>runoff from land and rivers</span></li>
-            <li><b>Algal bloom</b><span>phytoplankton take off</span></li>
-            <li><b>Shaded water</b><span>less light reaches the bed</span></li>
-            <li><b>Seagrass loss</b><span>underwater grasses die back</span></li>
-            <li><b>Decomposition</b><span>bacteria use up oxygen</span></li>
-            <li><b>Dead zone</b><span>bottom water goes hypoxic</span></li>
-          </ol>
-          <div class="stats">
-            <div class="stat"><b>24 yrs</b><span>of real conditions the model is tested against</span></div>
-            <div class="stat"><b>3</b><span>public data sources: CBP, USGS, NASA</span></div>
-            <div class="stat"><b>12k+</b><span>lines of model and game code</span></div>
-            <div class="stat"><b>2</b><span>modes: explore the bay, design a community</span></div>
-          </div>
         </section>
 
-        <section class="tile glass span-6" id="tennis-tracker" aria-labelledby="tt-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg><span class="status">In progress</span></p>
-          <h2 id="tt-h">Tennis ball speed &amp; spin tracker</h2>
-          <p class="meta">Python · OpenCV · PyAV · Android · scrcpy protocol</p>
-          <p>Radar guns give you speed but not spin. So I'm building my own tracker: a Pixel 9a films the court at 240 frames per second, the video streams live to a MacBook, and custom Python finds the ball and measures its speed. Spin comes next, from dots drawn on the ball.</p>
-          <ol class="flow" aria-label="Tracker pipeline">
-            <li><b>Phone camera</b><span>1080p at 238 fps</span></li>
-            <li><b>Wired link</b><span>adb over Ethernet, ~107 Mbps</span></li>
-            <li><b>Custom receiver</b><span>speaks scrcpy, keeps each frame's timestamp</span></li>
-            <li><b>Ring buffer</b><span>2 s of decoded frames</span></li>
-            <li><b>Detect &amp; fit</b><span>ball position against time</span></li>
-            <li><b>Courtside display</b><span>big numbers on any device</span></li>
-          </ol>
-          <div class="stats">
-            <div class="stat"><b>238.2</b><span>frames per second, measured</span></div>
-            <div class="stat"><b>4.2 ms</b><span>median gap between frames</span></div>
-            <div class="stat"><b>107 Mbps</b><span>sustained over a wired link</span></div>
-            <div class="stat"><b>~50 ms</b><span>behind real time</span></div>
-          </div>
-          <div class="split">
-            <div>
-              <h3>Progress</h3>
-              <ul class="steps">
-                <li class="done"><div><b>Stream</b> <span>240 fps from the phone with per-frame timestamps, no custom app</span></div></li>
-                <li class="done"><div><b>Receive</b> <span>live decoder, ring buffer and health monitoring, tested on the real phone</span></div></li>
-                <li class="done"><div><b>Display</b> <span>a big-number readout legible from 30 to 40 feet</span></div></li>
-                <li class="next"><div><b>Speed</b> <span>detect the ball, calibrate pixels to metres, fit position against time</span></div></li>
-                <li><div><b>Spin</b> <span>track dots on the ball and fit its rotation</span></div></li>
-              </ul>
-              <p class="muted small">The phone actually runs at 238.2 fps, not 240, which is why every speed calculation uses the frame's own timestamp instead of an assumed frame rate.</p>
-            </div>
-            <figure>
-              <div class="display-demo" role="img" aria-label="Display layout showing 112 miles per hour and 2,850 rpm as a test reading">
-                <div><b>112</b><span>mph</span></div>
-                <div><b>2,850</b><span>rpm</span></div>
-              </div>
-              <figcaption>The courtside display layout, with a test reading rather than a measured shot.</figcaption>
-            </figure>
-          </div>
+        <section class="tile glass span-3" id="tennis-tracker" aria-labelledby="tt-h">
+          <h2 id="tt-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg>Tennis ball speed &amp; spin tracker</h2>
+          <p><span class="status">In progress</span></p>
+          <p class="meta">Python · OpenCV · PyAV · Android</p>
+          <p>A system for measuring serve speed, and eventually spin, from a phone camera. The phone records at 240 frames per second and streams over a wired link to a laptop, where a custom receiver decodes each frame with its timestamp and Python locates the ball and fits its trajectory.</p>
+          <p>Streaming, decoding and a courtside display are complete. Ball detection and speed estimation are in progress, with spin estimation from marked balls to follow.</p>
         </section>
 
         <section class="tile glass span-3" id="website" aria-labelledby="web-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>HTML · CSS · JavaScript</p>
-          <h2 id="web-h">This website</h2>
-          <p>Built by hand, with no frameworks or templates. The background is a small simulation: each neuron has dendrites and an axon, action potentials run down axons to synapses, postsynaptic potentials travel back along dendrites, and a neuron fires when enough input arrives close together in space and time. The light is a WebGL caustics shader.</p>
+          <h2 id="web-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>This website</h2>
+          <p class="meta">HTML · CSS · JavaScript</p>
+          <p>Plain HTML, CSS and JavaScript, without frameworks or templates, built with help from Claude. I wrote the <a href="original/index.html">original version</a> (I know, go easy on me) entirely by hand in summer 2025. The background is a small spiking-network simulation: each neuron has dendrites and an axon, action potentials propagate to synapses, and a neuron fires when enough input arrives close together in space and time. Inhibitory interneurons keep activity in check, and the light is rendered by a WebGL caustics shader.</p>
           <button type="button" data-play>Play with the neurons</button>
         </section>
 
-        <section class="tile glass span-3" id="school" aria-labelledby="school-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Coursework projects</p>
-          <h2 id="school-h">From class</h2>
-          <ul class="plain">
-            <li><b>Housing-price neural network</b> <span class="tag">PyTorch</span><br><span class="muted small">Custom network, loss and training loop on California housing data.</span></li>
-            <li><b>Lexer, parser &amp; interpreter</b> <span class="tag">languages</span><br><span class="muted small">A small language, from tokens to a syntax tree to running code.</span></li>
-            <li><b>Malloc &amp; free</b> <span class="tag">systems</span><br><span class="muted small">Managing pages of memory by hand.</span></li>
-            <li><b>Garbage collectors</b> <span class="tag">systems</span><br><span class="muted small">Reference counting and stop-and-copy.</span></li>
-            <li><b>B-tree, scapegoat tree, KD-tree</b> <span class="tag">data structures</span><br><span class="muted small">Including k-nearest-neighbour lookup.</span></li>
-          </ul>
+        <section class="tile glass span-6" id="school" aria-labelledby="school-h">
+          <h2 id="school-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Coursework projects</h2>
+          <p class="muted">I built every one of these by hand, without AI.</p>
+          <div class="course-groups">
+            <h3 class="course-group">Systems and networking</h3>
+            <ul class="course-projects">
+              <li><span class="tag">CMSC417 · C</span><b>BitTorrent client</b><span class="muted small">Reads a .torrent file, finds peers through HTTP and UDP trackers, downloads every piece of the file from them, checks each piece against its SHA-1 hash, and can seed to other peers. I benchmarked it against the Transmission client.</span></li>
+              <li><span class="tag">CMSC417 · C</span><b>Chord distributed hash table</b><span class="muted small">A node in a peer-to-peer ring that joins the network, keeps its successor and finger tables up to date as nodes come and go, and finds which node owns any key. Messages are sent as Protocol Buffers.</span></li>
+              <li><span class="tag">CMSC417 · C</span><b>Chat server</b><span class="muted small">A working copy of the class chat server: users connect with a token, create and join password-protected rooms, and send messages to each other over a binary protocol.</span></li>
+              <li><span class="tag">CMSC417 · C</span><b>Distance-vector routing</b><span class="muted small">Routers on a simulated network share distance tables with their neighbours and settle on shortest-path routes, then recover when links fail or change cost.</span></li>
+              <li><span class="tag">CMSC216 · C</span><b>Memory allocator</b><span class="muted small">My own malloc and free. It asks the operating system for pages of memory, splits blocks to fit each request, and merges neighbouring free blocks so memory doesn't fragment.</span></li>
+              <li><span class="tag">CMSC216 · C</span><b>Build tool</b><span class="muted small">A small version of make: it reads a build file, works out which targets are out of date, and runs the commands to rebuild them in separate processes.</span></li>
+            </ul>
+            <h3 class="course-group">Programming languages</h3>
+            <ul class="course-projects">
+              <li><span class="tag">CMSC330 · OCaml</span><b>Interpreter</b><span class="muted small">A lexer, parser and evaluator for a small functional language with variables, functions, recursion and conditionals: it turns source text into a syntax tree and runs it.</span></li>
+              <li><span class="tag">CMSC330 · OCaml</span><b>Type checker and optimizer</b><span class="muted small">Rejects programs with type errors before they run, and simplifies the ones that pass by evaluating what it can ahead of time.</span></li>
+              <li><span class="tag">CMSC330 · OCaml</span><b>Regular-expression engine</b><span class="muted small">Turns a regular expression into a nondeterministic automaton, converts that into a deterministic one, and uses it to test whether strings match.</span></li>
+              <li><span class="tag">CMSC330 · Rust</span><b>Garbage collectors</b><span class="muted small">Three ways of reclaiming memory on a simulated heap: reference counting, mark-and-sweep, and stop-and-copy.</span></li>
+            </ul>
+            <h3 class="course-group">Data structures and databases</h3>
+            <ul class="course-projects">
+              <li><span class="tag">CMSC420 · Python</span><b>KD-tree with nearest-neighbour search</b><span class="muted small">Stores points in many dimensions and finds the k closest points to a query without checking every point.</span></li>
+              <li><span class="tag">CMSC420 · Python</span><b>Self-balancing trees</b><span class="muted small">A B-tree and a scapegoat tree: search trees that rebalance themselves on insert and delete so lookups stay fast.</span></li>
+              <li><span class="tag">CMSC424 · Java</span><b>B+ tree index</b><span class="muted small">The index structure databases use to find rows quickly: search, insert, delete and range scans over sorted keys.</span></li>
+              <li><span class="tag">CMSC424 · Java</span><b>Join algorithms</b><span class="muted small">Five ways a database combines two tables: simple, block and index nested-loop joins, sort-merge join and hash join.</span></li>
+            </ul>
+            <h3 class="course-group">Bioinformatics</h3>
+            <ul class="course-projects">
+              <li><span class="tag">CMSC423 · Java</span><b>Suffix-array read mapper</b><span class="muted small">Builds a suffix array of a genome in linear time with the skew algorithm, then finds where sequencing reads land in the SARS-CoV-2 genome.</span></li>
+              <li><span class="tag">CMSC423 · Java</span><b>FM-index</b><span class="muted small">A compressed index of a genome that can count and locate exact matches of a sequence without searching the whole genome.</span></li>
+              <li><span class="tag">CMSC423 · Java</span><b>Sequence alignment</b><span class="muted small">Lines up two DNA sequences with dynamic programming, finding the lowest-cost set of matches, mismatches and gaps, for both global and fitting alignment.</span></li>
+            </ul>
+            <h3 class="course-group">Machine learning and data</h3>
+            <ul class="course-projects">
+              <li><span class="tag">CMSC422 · NumPy</span><b>Neural network from scratch</b><span class="muted small">A feed-forward network with ReLU layers and backpropagation, written without a deep-learning library, alongside PCA and softmax regression.</span></li>
+              <li><span class="tag">CMSC422 · Python</span><b>Classic classifiers</b><span class="muted small">Decision trees, k-nearest neighbours and perceptrons, implemented by hand and tested on real datasets.</span></li>
+              <li><span class="tag">CMSC320 · PyTorch</span><b>Housing price model</b><span class="muted small">A neural network that predicts California house prices from census data, with my own loss function and training loop.</span></li>
+              <li><span class="tag">NACS643 · Python</span><b>Modeling neurons</b><span class="muted small">Simulated Poisson spike trains, decoded which stimulus a neuron saw from its spike counts, and fit a linear–nonlinear model to recordings from the LGN.</span></li>
+            </ul>
+            <h3 class="course-group">Earlier projects</h3>
+            <ul class="course-projects">
+              <li><span class="tag">CMSC132 · Java</span><b>Clear Cell game</b><span class="muted small">A falling-blocks puzzle game: rows of coloured cells move down each turn, and clicking a cell clears the matching cells around it before the board fills up.</span></li>
+            </ul>
+          </div>
         </section>
 
         <section class="tile glass span-6" aria-labelledby="skills-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0 5 5L11 19a2.1 2.1 0 0 1-3-3l8.5-8.5a4 4 0 0 1-2-2zM5 5l3 3"/></svg>Skills</p>
-          <h2 id="skills-h">Languages &amp; tools</h2>
+          <h2 id="skills-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0 5 5L11 19a2.1 2.1 0 0 1-3-3l8.5-8.5a4 4 0 0 1-2-2zM5 5l3 3"/></svg>Skills</h2>
           <ul class="chips mono">
             <li>Python</li><li>C</li><li>C++</li><li>Java</li><li>Rust</li><li>OCaml</li><li>MATLAB</li><li>R</li><li>x86 assembly</li><li>GDScript</li><li>JavaScript</li>
             <li>PyTorch</li><li>TensorFlow</li><li>pandas</li><li>Matplotlib</li><li>OpenCV</li><li>PostgreSQL</li><li>Git</li><li>Godot</li><li>Arduino</li><li>3D printing</li>
@@ -152,7 +138,7 @@
     </main>
 
     <footer class="foot glass">
-      <span>© 2026 Jasper Coles Hood · Hand-built, no frameworks</span>
+      <span>© 2026 Jasper Coles Hood · No frameworks</span>
       <button type="button" data-play>Play with the neurons</button>
     </footer>
   </div>

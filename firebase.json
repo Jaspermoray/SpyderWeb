@@ -35,18 +35,6 @@
           }
         ]
       }
-    ],
-    "redirects": [
-      {
-        "source": "/education",
-        "destination": "/",
-        "type": 301
-      },
-      {
-        "source": "/education.html",
-        "destination": "/",
-        "type": 301
-      }
     ]
   }
 }

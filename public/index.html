@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=503">
+  <link rel="stylesheet" href="style.css?v=523">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-  <script src="js/ocean.js?v=503" defer></script>
-  <script src="js/figures.js?v=503" defer></script>
+  <script src="js/ocean.js?v=523" defer></script>
+  <script src="js/figures.js?v=523" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -26,6 +26,7 @@
         <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="research.html">Research</a></li>
+          <li><a href="education.html">Education</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="hobbies.html">Hobbies</a></li>
           <li><a href="photos.html">Photos</a></li>
@@ -41,27 +42,25 @@
     <main id="main">
 
       <div class="bento">
-        <section class="tile glass hero hero-home span-4 tall" aria-labelledby="hi">
-          <!-- Portrait: replace this placeholder with <img class="portrait" src="pictures/me.jpg" alt="Jasper Coles Hood" width="400" height="400"> -->
-          <img class="portrait placeholder" src="pictures/icons/logo.png" alt="" width="200" height="200">
+        <section class="tile glass hero hero-home span-6" aria-labelledby="hi">
+          <img class="portrait" src="pictures/me-560.jpg" srcset="pictures/me-560.jpg 560w, pictures/me-1120.jpg 1120w" sizes="(max-width: 600px) 260px, 280px" width="1120" height="1394" alt="Jasper smiling in sunglasses on a mountainside, with Machu Picchu in the valley behind" fetchpriority="high" decoding="async">
           <div>
-            <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>Hi there</p>
-            <h1 id="hi">I'm Jasper.</h1>
-            <p class="lede">I'm a neuroscientist and software engineer. I build models of neural systems that are biologically inspired and still interpretable, so we can see why they work, not just that they do.</p>
-            <p>I finished two degrees at the University of Maryland in May 2026, in Biological Neuroscience and Computer Science. Now I work as a Faculty Research Assistant in Dr. Nan Xu's INSPIRE Lab, and I'm writing up a paper from Dr. Daniel Butts' Neurotheory Lab.</p>
-            <p>I'm from Cambridge, on Maryland's Eastern Shore, where I grew up driving boats and sailing dinghies and log canoes on the Choptank. If I'm not at a computer, I'm probably on the water or a tennis court.</p>
+            <h1 id="hi">About me</h1>
+            <p class="lede">I'm a neuroscientist and software engineer. I build biologically inspired models of neural systems that predict neuron activity but stay interpretable, so that we can glimpse how the brain works.</p>
+            <p>I finished two degrees at the University of Maryland in May 2026, in Cellular and Molecular Neuroscience and Computer Science. Now I work as a Faculty Research Assistant in Dr. Nan Xu's UMD INSPIRE Lab, and I'm writing up a paper on my modeling work with Dr. Dan Butts in the UMD Neurotheory Lab.</p>
+            <p>I'm from Cambridge, on Maryland's Eastern Shore, where I grew up driving boats and sailing absurd contraptions on the Choptank. When I'm not at a computer, I'm probably on a tennis court or on the water.</p>
             <ul class="chips">
-              <li>INSPIRE + Neurotheory Labs · UMD</li>
-              <li>B.S. Neuroscience &amp; B.S. CS, 2026</li>
+              <li><a href="https://www.inspirelab.site/" target="_blank" rel="noopener">INSPIRE Lab</a></li>
+              <li><a href="https://neurotheory.umd.edu" target="_blank" rel="noopener">Neurotheory Lab</a></li>
+              <li><a href="https://umd.edu" target="_blank" rel="noopener">UMD</a></li>
               <li>Cambridge, MD</li>
             </ul>
           </div>
         </section>
 
-        <section class="tile glass contact span-2" id="contact" aria-labelledby="contact-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Say hi</p>
-          <h2 id="contact-h">Get in touch</h2>
-          <p class="muted small">Happy to talk research, code, or boats.</p>
+        <section class="tile glass pair contact span-2" id="contact" aria-labelledby="contact-h">
+          <h2 id="contact-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Contact</h2>
+          <p class="muted small">Happy to talk research, code, or anything else really.</p>
           <div class="email"><a href="mailto:jasperhood@gmail.com">jasperhood@gmail.com</a><button type="button" data-copy="jasperhood@gmail.com">Copy</button></div>
           <div class="socials">
             <a href="https://github.com/Jaspermoray" target="_blank" rel="noopener">GitHub</a>
@@ -70,79 +69,71 @@
           </div>
         </section>
 
-        <a class="tile glass span-2" href="research.html#inspire">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 12h4l2-6 3 12 3-9 2 3h6"/></svg>Now</p>
-          <h2>Channel capacity in the brain</h2>
-          <p class="muted small">Measuring how much information one brain region sends another, in fMRI simulations and simultaneous calcium imaging and fMRI in mice.</p>
-          <span class="more">INSPIRE Lab</span>
+        <a class="tile glass pair span-4" href="research.html">
+          <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5a3 3 0 0 0-5.5-1.7A3 3 0 0 0 4 7.5a3.2 3.2 0 0 0-.6 5.3A3.2 3.2 0 0 0 6 18a3 3 0 0 0 6 .8zM12 5.5a3 3 0 0 1 5.5-1.7A3 3 0 0 1 20 7.5a3.2 3.2 0 0 1 .6 5.3A3.2 3.2 0 0 1 18 18a3 3 0 0 1-6 .8zM12 5.5v13.3M8.5 9.5a2.5 2.5 0 0 1 3.5 0M15.5 13a2.5 2.5 0 0 1-3.5 0"/></svg>Current work</h2>
+          <p class="muted small">I work on measuring how much information one brain region sends another. We use information theory and linear models to predict neural responses in fMRI, calcium imaging, and EEG, in both mice and humans.</p>
+          <p class="muted small">With the Neurotheory Lab, I'm also writing a paper on a novel drift term for spike-encoding models, which improves their performance while keeping them interpretable.</p>
         </a>
 
-        <a class="tile glass span-3 vt-research" href="research.html">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>Research</p>
-          <h2>Neural systems, modeled</h2>
-          <p class="muted">Foveal neurons in macaque V1, whole-brain connectivity, crayfish circuits on alcohol, and ocean drifters before that.</p>
-          <figure><svg class="viz" data-fig="raster" role="img" aria-label="Illustration of a spike raster: eight trials, denser firing during the stimulus"></svg></figure>
-          <span class="more">Read about my research</span>
+        <a class="tile glass pair span-4 vt-research" href="research.html">
+          <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9V3M9.5 13.5 4 17M14.5 13.5 20 17M12 3l-2-1.5M12 3l2-1.5M4 17l-.5 2.5M20 17l.5 2.5"/></svg>Research background</h2>
+          <p class="muted">Foveal neurons in macaque V1, whole-brain connectivity, crayfish circuits on alcohol, and ocean drifters before that. My research focuses have been informed and molded by scientific mentors across brain areas, imaging modalities, species, and computational techniques.</p>
+          <figure class="fig-row">
+            <svg class="viz" data-fig="raster" role="img" aria-label="Illustration of a spike raster: eight trials, denser firing during the stimulus"></svg>
+            <svg class="viz" data-fig="brain" role="img" aria-label="Illustration of a grey brain seen from the side, with a few regions coloured in as in an fMRI component analysis"></svg>
+            <svg class="viz" data-fig="crayfish" role="img" aria-label="Illustration of a crayfish seen from above, with a motion tracker's bounding box, pose keypoints and trail"></svg>
+            <svg class="viz" data-fig="choptank" role="img" aria-label="Illustration of the Choptank River outline with a GPS location pin near Cambridge, Maryland"></svg>
+          </figure>
         </a>
 
-        <a class="tile glass span-3 vt-projects" href="projects.html">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Projects</p>
-          <h2>Things I've built</h2>
+        <a class="tile glass pair span-2 vt-projects" href="projects.html">
+          <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Projects</h2>
           <ul class="plain">
             <li><b>A Chesapeake Bay eutrophication game</b><br><span class="muted small">A real biogeochemistry model you can sail around in.</span></li>
-            <li><b>A 240 fps tennis ball tracker</b><br><span class="muted small">Speed now, spin next, from a phone camera.</span></li>
+            <li><b>A 240 fps tennis ball tracker</b><br><span class="muted small">Serve speed first, then spin, from a phone camera.</span></li>
             <li><b>This website</b><br><span class="muted small">Including the neurons behind this text.</span></li>
           </ul>
-          <span class="more">See the projects</span>
         </a>
 
-        <a class="tile glass span-3 vt-hobbies" href="hobbies.html">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3v14M11 4l7 11h-7M11 6 5 15h6M3 19c3 2 15 2 18 0"/></svg>Hobbies</p>
-          <img class="tile-photo taller" src="pictures/grid/logcanoe-800.jpg" srcset="pictures/grid/logcanoe-800.jpg 800w, pictures/grid/logcanoe-1600.jpg 1600w" sizes="(max-width: 600px) 90vw, 560px" width="1600" height="1250" alt="A log canoe racing under full sail" loading="lazy" decoding="async">
-          <h2>On the water, on the court</h2>
-          <p class="muted">Log canoes, dinghies, tennis, freediving, and the occasional mountain.</p>
-          <span class="more">More about me</span>
-        </a>
-
-        <a class="tile glass span-3 vt-photos" href="photos.html">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photos</p>
-          <h2>From the water and the trail</h2>
-          <div class="strip two">
-            <img src="pictures/grid/banff-800.jpg" srcset="pictures/grid/banff-800.jpg 800w, pictures/grid/banff-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Banff mountain stream" loading="lazy" decoding="async">
-            <img src="pictures/grid/dive-800.jpg" srcset="pictures/grid/dive-800.jpg 800w, pictures/grid/dive-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Freediving a reef in Phuket" loading="lazy" decoding="async">
-            <img src="pictures/grid/skiff-800.jpg" srcset="pictures/grid/skiff-800.jpg 800w, pictures/grid/skiff-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Morning on the Choptank" loading="lazy" decoding="async">
-            <img src="pictures/grid/komodo-800.jpg" srcset="pictures/grid/komodo-800.jpg 800w, pictures/grid/komodo-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Squall in Komodo National Park" loading="lazy" decoding="async">
-          </div>
-          <span class="more">Open the gallery</span>
-        </a>
-
-        <section class="tile glass span-2" aria-labelledby="edu">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg>Education</p>
-          <h2 id="edu">University of Maryland</h2>
-          <p class="meta">College Park · 2022–2026 · GPA 3.8</p>
+        <a class="tile glass pair span-2 vt-education" href="education.html">
+          <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg>Education</h2>
+          <p class="meta">University of Maryland · 2022–2026</p>
           <ul class="ticks small">
-            <li>B.S. Biological Neuroscience</li>
-            <li>B.S. Computer Science</li>
-            <li>BSOS Summer Scholars research funding, 2023 and 2024</li>
+            <li>B.S. Cellular and Molecular Neuroscience</li>
+            <li>B.S. Computer Science, General Track</li>
           </ul>
-        </section>
+        </a>
 
-        <section class="tile glass span-4" aria-labelledby="pubs-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/></svg>Recent work</p>
-          <h2 id="pubs-h">Publications &amp; presentations</h2>
+        <a class="tile glass pair span-4" href="research.html#publications">
+          <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/></svg>Publications</h2>
           <ul class="pubs">
             <li>Channel capacity for time-resolved effective connectivity in functional neuroimaging.
               <span class="venue">Jian, Li, Kang, <b>Coles Hood</b>, Multezem, Mandino, Lake &amp; Xu · bioRxiv preprint, 2026 · under review</span></li>
             <li>A drift layer for modeling nonstationary neural responses in large-scale recordings.
               <span class="venue"><b>Coles Hood</b> &amp; Butts · in preparation</span></li>
           </ul>
-          <p class="small" style="margin-top:12px"><a href="research.html#publications">All publications and posters →</a></p>
-        </section>
+        </a>
+
+        <a class="tile glass pair span-4 vt-photos" href="photos.html">
+          <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photos</h2>
+          <div class="strip two wide-strip">
+            <img src="pictures/grid/banff-800.jpg" srcset="pictures/grid/banff-800.jpg 800w, pictures/grid/banff-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Banff mountain stream" loading="lazy" decoding="async">
+            <img src="pictures/grid/dive-800.jpg" srcset="pictures/grid/dive-800.jpg 800w, pictures/grid/dive-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Freediving a reef in Phuket" loading="lazy" decoding="async">
+            <img src="pictures/grid/skiff-800.jpg" srcset="pictures/grid/skiff-800.jpg 800w, pictures/grid/skiff-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Morning on the Choptank" loading="lazy" decoding="async">
+            <img src="pictures/grid/komodo-800.jpg" srcset="pictures/grid/komodo-800.jpg 800w, pictures/grid/komodo-1600.jpg 1600w" sizes="260px" width="1600" height="1200" alt="Squall in Komodo National Park" loading="lazy" decoding="async">
+          </div>
+        </a>
+
+        <a class="tile glass pair span-2 vt-hobbies" href="hobbies.html">
+          <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14M12 4l6.5 11H12zM10.5 7.5 5.5 15h5zM3.5 18h17l-2.5 3h-12z"/></svg>Hobbies</h2>
+          <img class="tile-photo wide" src="pictures/grid/logcanoe-800.jpg" srcset="pictures/grid/logcanoe-800.jpg 800w, pictures/grid/logcanoe-1600.jpg 1600w" sizes="(max-width: 600px) 90vw, 560px" width="1600" height="1250" alt="A log canoe racing under full sail" loading="lazy" decoding="async">
+          <p class="muted">Log canoes, dinghies, tennis, freediving, and the occasional mountain.</p>
+        </a>
       </div>
     </main>
 
     <footer class="foot glass">
-      <span>© 2026 Jasper Coles Hood · Hand-built, no frameworks</span>
+      <span>© 2026 Jasper Coles Hood · No frameworks</span>
       <button type="button" data-play>Play with the neurons</button>
     </footer>
   </div>

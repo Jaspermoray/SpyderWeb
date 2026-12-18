@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=503">
+  <link rel="stylesheet" href="style.css?v=523">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-  <script src="js/ocean.js?v=503" defer></script>
-  <script src="js/lightbox.js?v=503" defer></script>
+  <script src="js/ocean.js?v=523" defer></script>
+  <script src="js/lightbox.js?v=523" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -26,6 +26,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="research.html">Research</a></li>
+          <li><a href="education.html">Education</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="hobbies.html" aria-current="page">Hobbies</a></li>
           <li><a href="photos.html">Photos</a></li>
@@ -42,74 +43,62 @@
 
       <div class="bento">
         <section class="tile glass hero page-hero vt-hobbies">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3v14M11 4l7 11h-7M11 6 5 15h6M3 19c3 2 15 2 18 0"/></svg>Hobbies</p>
-          <h1>Off the clock</h1>
-          <p class="lede">Most of my free time is spent on or in the water, with tennis filling the gaps.</p>
+          <h1><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3v14M11 4l7 11h-7M11 6 5 15h6M3 19c3 2 15 2 18 0"/></svg>Hobbies</h1>
         </section>
 
-        <section class="tile glass span-4 tall" id="sailing" aria-labelledby="sail-h">
-          <a href="pictures/photos/logcanoe.jpg" data-lightbox="hobbies" data-caption="Log canoe racing" data-place="Chesapeake Bay, MD"><img class="tile-photo" src="pictures/grid/logcanoe-800.jpg" srcset="pictures/grid/logcanoe-800.jpg 800w, pictures/grid/logcanoe-1600.jpg 1600w" sizes="(max-width: 600px) 90vw, 760px" width="1600" height="1250" alt="A Chesapeake Bay log canoe racing under full sail, crew out on the hiking boards" loading="lazy" decoding="async"></a>
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3v14M11 4l7 11h-7M11 6 5 15h6M3 19c3 2 15 2 18 0"/></svg>Sailing</p>
-          <h2 id="sail-h">Log canoes, dinghies, and boats of all sizes</h2>
-          <p>I grew up on the Choptank racing Chesapeake Bay log canoes, where the crew climbs out on hiking boards to keep an enormous rig upright, and sailing every dinghy I could get my hands on.</p>
-          <ul class="ticks">
-            <li>Senior sailing instructor, Cambridge Junior Sailing Program, summers 2018 to 2023: lesson plans for competitive youth sailors, race-day coaching, regatta logistics and boat repairs.</li>
-            <li>UMD club sailing, 2022 to 2026.</li>
-            <li>Maryland boater's license, and a skiff I restored for still mornings on the river.</li>
-          </ul>
+        <section class="tile glass span-6" id="sailing" aria-labelledby="sail-h">
+          <h2 id="sail-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14M12 4l6.5 11H12zM10.5 7.5 5.5 15h5zM3.5 18h17l-2.5 3h-12z"/></svg>Sailing</h2>
+            <p>I grew up on the Choptank and have been sailing for about as long as I can remember. These days I'll sail just about anything that floats, and a few things that don't.</p>
+            <ul class="boats">
+              <li><b>Lasers.</b> The boat I grew up racing: a small singlehanded dinghy that rewards fitness and punishes mistakes. I later taught racing with the Cambridge Yacht Club.</li>
+              <li><b>Day Sailer II.</b> A 17-foot sloop I restored, and my go-to for an easy evening sail.</li>
+              <li><b>UFO.</b> A little foiling catamaran that climbs out of the water onto hydrofoils once it gets going.</li>
+              <li><b>Log canoe.</b> I race on <i>Persistence</i>, a Chesapeake Bay log canoe, the traditional racing boat of the Eastern Shore, with a narrow hull, an enormous rig and a crew out on hiking boards to keep it all upright.</li>
+              <li><b>DN iceboat.</b> For when the water stops cooperating: a sail, a plank, and three steel runners.</li>
+            </ul>
+          <div class="media-grid">
+            <figure class="media"><video src="pictures/hobbies/ufo.mp4" poster="pictures/hobbies/ufo-poster.jpg" width="960" height="540" muted loop playsinline controls preload="metadata" autoplay aria-label="Video of Jasper foiling on a UFO catamaran"></video><figcaption>Flying the UFO.</figcaption></figure>
+            <figure class="media"><video src="pictures/hobbies/iceboat.mp4" poster="pictures/hobbies/iceboat-poster.jpg" width="960" height="540" muted loop playsinline controls preload="metadata" aria-label="Video from a DN iceboat sailing fast across the ice"></video><figcaption>A DN iceboat at speed.</figcaption></figure>
+            <figure class="media"><video src="pictures/hobbies/persistence.mp4" poster="pictures/hobbies/persistence-poster.jpg" width="960" height="540" muted loop playsinline controls preload="metadata" aria-label="Video of the log canoe Persistence racing, crew out on the hiking boards"></video><figcaption>Persistence racing.</figcaption></figure>
+          </div>
+          <div class="media-grid">
+            <figure class="media"><a href="pictures/hobbies/laser-1600.jpg" data-lightbox="hobbies" data-caption="Hiking out on a Laser."><img src="pictures/hobbies/laser-800.jpg" width="800" height="600" alt="Jasper hiking out hard on a Laser" loading="lazy" decoding="async"></a><figcaption>Hiking out on a Laser.</figcaption></figure>
+            <figure class="media tall"><a href="pictures/hobbies/daysailer-1200.jpg" data-lightbox="hobbies" data-caption="Sunset on the Day Sailer."><img src="pictures/hobbies/daysailer-1200.jpg" width="1200" height="1600" alt="View along the deck of the Day Sailer toward the sunset" loading="lazy" decoding="async"></a><figcaption>Sunset on the Day Sailer.</figcaption></figure>
+            <figure class="media tall"><a href="pictures/hobbies/windsurf-1000.jpg" data-lightbox="hobbies" data-caption="And the occasional windsurf."><img src="pictures/hobbies/windsurf-1000.jpg" style="object-position: center 80%" width="1000" height="1306" alt="A windsurfer with a bright sail on the river" loading="lazy" decoding="async"></a><figcaption>And the occasional windsurf.</figcaption></figure>
+          </div>
         </section>
 
-        <section class="tile glass span-2" id="tennis" aria-labelledby="ten-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg>Tennis</p>
-          <h2 id="ten-h">Always up for a hit</h2>
-          <p class="small">UMD club tennis 2022 to 2026, and a volunteer coach at the Cambridge Tennis Camp every June from 2017 to 2025.</p>
-          <p class="small">It's also why I'm <a href="projects.html#tennis-tracker">building a ball tracker</a>.</p>
+        <section class="tile glass span-3" id="tennis" aria-labelledby="ten-h">
+          <h2 id="ten-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg>Tennis</h2>
+          <p>I'll play tennis with pretty much anyone, any time. I played varsity in high school and made it to states a couple of times, but these days it's mostly about long rallies of baseline drives.</p>
+          <p>On the side, I'm <a href="projects.html#tennis-tracker">building a ball tracker</a>.</p>
         </section>
 
-        <section class="tile glass span-2" id="swimming" aria-labelledby="swim-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M8 9a4 4 0 0 1 8 0"/></svg>Swimming</p>
-          <h2 id="swim-h">In the water</h2>
-          <p class="small">Lifelong swimmer and open-water swimmer. I volunteered as a swim coach with the YMCA of the Chesapeake from 2016 to 2018, teaching water safety and first strokes.</p>
+        <section class="tile glass span-3" id="swimming" aria-labelledby="swim-h">
+          <h2 id="swim-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M8 9a4 4 0 0 1 8 0"/></svg>Swimming</h2>
+          <p>Swimming is my favourite way to get exercise, and a long set in the pool always leaves me feeling great. I swam competitively in high school and preferred distance freestyle, the longer the better, and made it to states with our relay. I've also taught swim lessons, and found it to be one of the most rewarding experiences I've ever had.</p>
         </section>
 
         <section class="tile glass span-3" id="diving" aria-labelledby="dive-h">
-          <a href="pictures/photos/dive.jpg" data-lightbox="hobbies" data-caption="Freediving the reef" data-place="Phuket, Thailand"><img class="tile-photo" src="pictures/grid/dive-800.jpg" srcset="pictures/grid/dive-800.jpg 800w, pictures/grid/dive-1600.jpg 1600w" sizes="(max-width: 600px) 90vw, 560px" width="1600" height="1200" alt="A freediver above a coral reef in clear blue water off Phuket" loading="lazy" decoding="async"></a>
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M8 9a4 4 0 0 1 8 0"/></svg>Below the surface</p>
-          <h2 id="dive-h">Freediving, SCUBA &amp; surf</h2>
-          <p class="small">Freediving reefs from Thailand to Fiji, Open Water SCUBA certified, plus surfing and windsurfing whenever there's swell or wind.</p>
+          <h2 id="dive-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 20c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M8 9a4 4 0 0 1 8 0"/></svg>Freediving &amp; SCUBA</h2>
+          <a href="pictures/photos/dive.jpg" data-lightbox="hobbies" data-caption="Freediving over a reef"><img class="tile-photo" src="pictures/grid/dive-800.jpg" srcset="pictures/grid/dive-800.jpg 800w, pictures/grid/dive-1600.jpg 1600w" sizes="(max-width: 600px) 90vw, 560px" width="1600" height="1200" alt="A freediver above a coral reef in clear blue water" loading="lazy" decoding="async"></a>
+          <p>Freediving and SCUBA, with an Open Water certification. Watching manta rays swim 20 feet above you is absolutely magical.</p>
         </section>
 
         <section class="tile glass span-3" id="hiking" aria-labelledby="hike-h">
+          <h2 id="hike-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 20 7-12 4 6 3-4 6 10zM8 10l2 2 2-2"/></svg>Hiking</h2>
           <a href="pictures/photos/banff.jpg" data-lightbox="hobbies" data-caption="Mountain stream" data-place="Banff National Park, AB"><img class="tile-photo" src="pictures/grid/banff-800.jpg" srcset="pictures/grid/banff-800.jpg 800w, pictures/grid/banff-1600.jpg 1600w" sizes="(max-width: 600px) 90vw, 560px" width="1600" height="1200" alt="A snowy mountain stream through evergreens in Banff National Park" loading="lazy" decoding="async"></a>
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 20 7-12 4 6 3-4 6 10zM8 10l2 2 2-2"/></svg>Hiking</p>
-          <h2 id="hike-h">Anywhere that isn't flat</h2>
-          <p class="small">Backpacking and hiking whenever I'm somewhere with hills. Favourites: Banff and Jasper in the Canadian Rockies, Isle Royale, and Old Rag in Shenandoah.</p>
+          <p>Backpacking and hiking whenever I'm somewhere with hills. Favourites: Banff and Jasper in the Canadian Rockies, Death Valley, and Old Rag in Shenandoah.</p>
         </section>
 
-        <section class="tile glass span-2" aria-labelledby="make-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0 5 5L11 19a2.1 2.1 0 0 1-3-3l8.5-8.5a4 4 0 0 1-2-2zM5 5l3 3"/></svg>Making things</p>
-          <h2 id="make-h">Workshop</h2>
-          <p class="small">3D printing, Arduino projects, and fixing boats, usually in that order of tidiness.</p>
-        </section>
-
-        <section class="tile glass span-2" aria-labelledby="games-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13h.01"/></svg>Video games</p>
-          <h2 id="games-h">Playing, and now making</h2>
-          <p class="small">I play them, and lately I'm <a href="projects.html#bay-game">building one about the Chesapeake Bay</a>.</p>
-        </section>
-
-        <section class="tile glass span-2" aria-labelledby="coffee-h">
-          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></svg>Coffee</p>
-          <h2 id="coffee-h">Outside the café</h2>
-          <p class="small">Sitting outside a coffee shop with coffee I can't quite justify, working on whatever's next.</p>
-        </section>
       </div>
     </main>
 
     <footer class="foot glass">
-      <span>© 2026 Jasper Coles Hood · Hand-built, no frameworks</span>
+      <span>© 2026 Jasper Coles Hood · No frameworks</span>
       <button type="button" data-play>Play with the neurons</button>
     </footer>
   </div>
+  <script>if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("video[autoplay]").forEach(v => { v.removeAttribute("autoplay"); v.pause(); });</script>
 </body>
 </html>
